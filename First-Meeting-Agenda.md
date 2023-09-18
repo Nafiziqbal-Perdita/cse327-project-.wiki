@@ -1,5 +1,5 @@
 # **Meeting Agenda**
-### **Date/Location: 17th Aug,2020 at Google Meet**
+### **Date/Location: 17th Aug,2023 at Google Meet**
 
 # **Updates/Information**
 * Next 5 days, we’re going to work on making SRS
