@@ -11,7 +11,9 @@
 * Customer clicks on the "Sign Up" button.
 * Customer provides required registration information.
 * Customer creates an account.
+
 **Precondition**: The customer is not logged in.
+
 **Post condition**: Customer becomes a registered user and can log in.
 
 ### 2. Title: User Login
