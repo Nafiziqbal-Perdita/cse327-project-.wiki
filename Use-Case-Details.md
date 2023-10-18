@@ -7,6 +7,7 @@
 
 ### 1. Title: User Registration
 **Actor**: Customer
+
 **Scenario**:
 * Customer clicks on the "Sign Up" button.
 * Customer provides required registration information.
@@ -18,6 +19,7 @@
 
 ### 2. Title: User Login
 **Actor**: Customer
+
 **Scenario**:
 * Customer clicks on the "Log In" button.
 * Customer provides login credentials.
@@ -28,6 +30,7 @@
 
 ### 3. Title: Search for Products
 **Actor**: Customer
+
 **Scenario**:
 * Customer uses the search bar to look for specific organic products.
 
@@ -38,6 +41,7 @@
 
 ### 4. Title: Add Product to Cart
 **Actor**: Customer
+
 **Scenario**:
 * Customer selects a product.
 * Customer adds the product to the shopping cart.
@@ -48,6 +52,7 @@
 
 ### 5. Title: Checkout
 **Actor**: Customer
+
 **Scenario**:
 * Customer goes to the shopping cart.
 * Customer reviews and modifies the cart.
@@ -60,6 +65,7 @@
 
 ### 6. Browse Products
 **Actor**: Customer
+
 **Scenario**: 
 * Customer opens the website. 
 * Customer browses the categories and products.
@@ -69,6 +75,7 @@
 
 ### 7. Manage Inventory
 **Actor**: Organic Farmer
+
 **Scenario**:
 * Organic Farmer logs in to the system.
 * Farmer updates their available inventory.
@@ -90,6 +97,7 @@
 
 ### 9. Admin Manages Products
 **Actor**: Admin
+
 **Scenario**:
 * Admin logs in to the admin panel.
 * Admin adds a new product.
@@ -101,6 +109,7 @@
 
 ### 10. Admin Maintains Website
 **Actor**: Admin
+
 **Scenario**:
 * Admin logs in to the admin panel.
 * Admin performs maintenance tasks on the website.
@@ -112,6 +121,7 @@
 
 ### 11. Deliver Product
 **Actor**: Delivery Man
+
 **Scenario**:
 * Delivery man logs in to the website.
 * Delivery man views pending orders.
