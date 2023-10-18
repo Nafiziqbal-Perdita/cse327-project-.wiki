@@ -1,4 +1,4 @@
-# Project Title: Organic Food eCommerce Website Use Case Diagram
+# Project Title: Organic Food eCommerce Website Use Case Diagram Details
 **Actors:**
 * Customer
 * Organic Farmer
