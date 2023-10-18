@@ -79,6 +79,7 @@
 
 ### 8. Supply Products
 **Actor**: Organic Farmer
+
 **Scenario**:
 * Farmer indicates the availability of certain products.
 * The system notifies the customer of the availability.
